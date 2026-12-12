@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: 6BA382EE.
+CRC32 da ROM depois do patch: ECA266BB.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -507,8 +507,9 @@ O que muda:
 - Faíscas da carga do buster: as pequenas eram azuis e as da carga completa verdes; agora são
   roxas, nos tons do tiro do B.Buster (as pequenas no roxo escuro, as da carga completa num roxo
   mais claro e no branco), com qualquer arma e durante a piscada da carga. Fundido com o Treble,
-  as faíscas saem nos laranjas do Super Bass. No versus e na campanha do Mega Man continuam como
-  no original. Num save state feito antes desta versão as faíscas só mudam ao entrar numa fase.
+  o Super Bass também tem as faíscas roxas, nos mesmos tons (a paleta dele não tem esses roxos
+  no mesmo lugar, então os desenhos das faíscas são trocados quando ele funde ou se separa).
+  No versus e na campanha do Mega Man continuam como no original. Num save state feito antes desta versão as faíscas só mudam ao entrar numa fase.
 - Dano do buster (Bass e Mega Man): no jogo original a meia carga dava o mesmo dano do tiro
   normal. Agora cada nível de carga dá 1 ponto a mais: tiro normal 1, meia carga 2 (antes 1) e
   carga total 3 (antes 2), e o chute 4. Isso vale para os chefes e para quase todos os inimigos.
