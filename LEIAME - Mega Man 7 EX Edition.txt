@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: D19E7FA6.
+CRC32 da ROM depois do patch: 6BA382EE.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -482,8 +482,9 @@ O que muda:
   o Bass o A não faz nada.
 - Chute do Bass (ideia e animação do patch "Bass Update v36", de TurianX9): com o buster
   totalmente carregado, segure para cima e solte o botão de tiro. No lugar do tiro carregado o
-  Bass se abaixa, salta girando e chuta, com as cores verdes da carga enquanto sobe (o detalhe
-  roxo da bochecha e o olho continuam roxos), com um som próprio: o efeito 27 do jogo (o mais
+  Bass se abaixa, salta girando e chuta, em tons de roxo enquanto sobe (os mesmos roxos do tiro
+  do B.Buster; antes eram as cores verdes da carga. O detalhe roxo da bochecha e o olho
+  continuam como estão), com um som próprio: o efeito 27 do jogo (o mais
   parecido com o do chute na versão do Anniversary Collection) 3 semitons mais grave, como um
   efeito novo, 7B (o 27 continua igual nos inimigos que o usam), tocado no canal do buster, sem
   cortar a música (antes o chute não tinha som); depois cai normalmente. O salto vai na diagonal,
@@ -500,6 +501,14 @@ O que muda:
   Corrigido: o jogo travava em alguns inimigos (na fase do Slash Man, no alto da segunda escada,
   por exemplo). A checagem do chute que roda em cada inimigo não funcionava quando o código do
   inimigo a chamava no modo de 16 bits; agora ela funciona nos dois modos.
+  Corrigido: na sala de alguns chefes (o Freeze Man, por exemplo) o chute ficava sem as cores
+  dele (o Bass continuava laranja): o chefe devolve a paleta normal do Bass a cada quadro. Agora,
+  quando a paleta é devolvida no meio do chute, as cores do chute voltam por cima.
+- Faíscas da carga do buster: as pequenas eram azuis e as da carga completa verdes; agora são
+  roxas, nos tons do tiro do B.Buster (as pequenas no roxo escuro, as da carga completa num roxo
+  mais claro e no branco), com qualquer arma e durante a piscada da carga. Fundido com o Treble,
+  as faíscas saem nos laranjas do Super Bass. No versus e na campanha do Mega Man continuam como
+  no original. Num save state feito antes desta versão as faíscas só mudam ao entrar numa fase.
 - Dano do buster (Bass e Mega Man): no jogo original a meia carga dava o mesmo dano do tiro
   normal. Agora cada nível de carga dá 1 ponto a mais: tiro normal 1, meia carga 2 (antes 1) e
   carga total 3 (antes 2), e o chute 4. Isso vale para os chefes e para quase todos os inimigos.
